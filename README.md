@@ -1,9 +1,8 @@
-# digital-invitation
 # 💒 Undangan Digital – Intan & Aldo
 
 ## Struktur Folder
 
-
+```
 wedding-invitation/
 ├── index.html                    ← Cover (foto anak + countdown + Open Invitation)
 ├── pages/
@@ -31,22 +30,23 @@ wedding-invitation/
 │       ├── foto-aldo-kecil.jpg   ← Foto masa kecil Aldo
 │       ├── foto-intan.jpg        ← Foto Intan (halaman mempelai)
 │       └── foto-aldo.jpg         ← Foto Aldo (halaman mempelai)
-
+```
 
 ## Cara Export dari Canva
 
 1. Pilih elemen floral/ilustrasi → pindahkan ke halaman baru kosong
 2. File → Download → PNG → centang "Transparent background"
-3. Simpan dengan nama sesuai tabel di atas ke folder assets/images/
+3. Simpan dengan nama sesuai tabel di atas ke folder `assets/images/`
 
 ## Nama Tamu dari URL
 
-
+```
 https://domainmu.com/?nama=Pak+Budi+Santoso
-
+```
 
 ## Ganti Tanggal Countdown
 
-Edit assets/js/countdown.js baris:
-js
+Edit `assets/js/countdown.js` baris:
+```js
 var TARGET = new Date("2025-07-04T08:00:00");
+```
